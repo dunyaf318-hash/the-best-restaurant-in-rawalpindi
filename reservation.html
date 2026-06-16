@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book A Table | PindiGold Luxury Dining</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Main Style File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Premium Header -->
+    <header>
+        <div class="logo">Pindi<span>Gold</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Our Story</a></li>
+                <li class="dropdown">
+                    <a href="menu-main.html" class="dropbtn">Menus ▾</a>
+                    <div class="dropdown-content">
+                        <a href="menu-main.html">Main Menu</a>
+                        <a href="menu-deals.html">Pindi Deals</a>
+                    </div>
+                </li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="catering.html">Catering</a></li>
+                <li><a href="testimonials.html">Reviews</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cta-btn">
+            <a href="reservation.html" class="btn-gold">Book A Table</a>
+        </div>
+    </header>
+
+    <!-- Reservation Page Section -->
+    <section class="reservation-section">
+        <div class="reservation-container">
+            
+            <!-- Left Info Box -->
+            <div class="reservation-info">
+                <span class="sub-title">Secure Your Seat</span>
+                <h2>Reserve A Royal Table</h2>
+                <p>Join us for an exceptional luxury dining experience. Please fill out the form to reserve your table. For parties larger than 10 people, please call our hotline directly.</p>
+                
+                <div class="info-details">
+                    <div class="info-item">
+                        <strong>📞 Call Us Directly:</strong>
+                        <p>+92 (51) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>📍 Location:</strong>
+                        <p>Phase 7, Rawalpindi, Pakistan</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>🕒 Timing:</strong>
+                        <p>Lunch: 12:00 PM - 4:00 PM <br> Dinner: 7:00 PM - 12:00 AM</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Booking Form -->
+            <div class="reservation-form-box">
+                <form action="#" method="POST" class="booking-form">
+                    <div class="form-grid">
+                        
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="03xx xxxxxxx" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" required>
+                                <option value="" disabled selected>Select Guests</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 Persons</option>
+                                <option value="3-4">3-4 Persons</option>
+                                <option value="5-6">5-6 Persons</option>
+                                <option value="7+">7+ Persons (Family Lounge)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="time">Time Slot</label>
+                            <select id="time" required>
+                                <option value="" disabled selected>Select Time</option>
+                                <option value="12pm">12:00 PM (Lunch)</option>
+                                <option value="2pm">02:00 PM (Lunch)</option>
+                                <option value="7pm">07:00 PM (Dinner)</option>
+                                <option value="9pm">09:00 PM (Dinner)</option>
+                                <option value="10pm">10:00 PM (Late Night)</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="message">Special Requests / Notes</label>
+                        <textarea id="message" rows="4" placeholder="Any allergies, birthday setups, or window seat preferences..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-gold form-submit-btn">Confirm Reservation Request</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>

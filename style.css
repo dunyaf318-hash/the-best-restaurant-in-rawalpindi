@@ -1,0 +1,1752 @@
+/* --- CSS Reset & Clean Typography --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Modern Slate Base */
+body {
+    background-color: #0f1115; /* Matte Midnight Slate */
+    color: #cbd5e1; /* Clean modern silver-white text */
+    overflow-x: hidden;
+}
+
+/* Serif font only for main elegant headings */
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    letter-spacing: 0px;
+}
+
+/* --- Sleek Minimalist Navigation Bar --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: #161920; /* Dark Slate Layer */
+    border-bottom: 1px solid #242936; /* Clean crisp border */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    color: #ff3366; /* Electric Crimson Accent */
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 16px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #94a3b8;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #ff3366;
+}
+
+/* Dropdown Menu Customization */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #161920;
+    min-width: 180px;
+    box-shadow: 0px 12px 30px rgba(0,0,0,0.4);
+    z-index: 1;
+    border: 1px solid #242936;
+    margin-top: 15px;
+}
+
+.dropdown-content a {
+    color: #94a3b8;
+    padding: 12px 20px;
+    text-transform: none;
+    font-size: 14px;
+    display: block;
+    transition: all 0.2s;
+}
+
+.dropdown-content a:hover {
+    background-color: #1e222b;
+    color: #ff3366;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* --- Modern Dynamic Buttons --- */
+.btn-gold {
+    background-color: #ff3366; /* Electric Crimson Button */
+    color: #ffffff;
+    padding: 12px 26px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 4px; /* Slightly rounded for modern apps look */
+    transition: all 0.3s ease;
+    border: 1px solid #ff3366;
+    display: inline-block;
+}
+
+.btn-gold:hover {
+    background-color: transparent;
+    color: #ff3366;
+    box-shadow: 0px 4px 20px rgba(255, 51, 102, 0.3);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #ffffff;
+    padding: 12px 26px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 1px solid #334155;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    margin-left: 15px;
+    display: inline-block;
+}
+
+.btn-outline:hover {
+    border-color: #ff3366;
+    color: #ff3366;
+}
+
+/* --- Minimalist Hero Section --- */
+.hero {
+    position: relative;
+    height: 65vh;
+    background-color: #121419; 
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    border-bottom: 1px solid #1e222b;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.sub-title {
+    color: #ff3366;
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.hero-content h1 {
+    font-size: 54px;
+    color: #ffffff;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-content h1 span {
+    color: #ff3366;
+    font-style: normal; /* Removed italic for a clean look */
+}
+
+.hero-content p {
+    font-size: 15px;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    font-weight: 400;
+}
+
+/* --- Clean Intro Section --- */
+.intro-section {
+    padding: 85px 8%;
+    background-color: #0f1115; 
+}
+
+.intro-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.intro-text {
+    flex: 1;
+}
+
+.gold-text {
+    color: #ff3366;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.intro-text h2 {
+    font-size: 38px;
+    color: #ffffff;
+    margin: 12px 0;
+    font-weight: 600;
+}
+
+.intro-text p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+.read-more {
+    color: #ff3366;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: all 0.2s;
+}
+
+.read-more:hover {
+    padding-left: 5px;
+}
+
+.intro-image-placeholder {
+    flex: 1;
+    height: 360px;
+    background: #161920; 
+    border: 1px solid #242936;
+    border-radius: 6px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.luxury-badge {
+    position: absolute;
+    bottom: -15px;
+    left: -15px;
+    background-color: #ff3366;
+    color: #ffffff;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 4px;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+    .intro-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .hero-content h1 {
+        font-size: 36px;
+    }
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 5%;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+/* ==========================================================================
+   Menu Page Styles (Nordic Slate & Neon Crimson Concept)
+   ========================================================================== */
+
+/* Menu Upper Banner */
+.menu-banner {
+    padding: 80px 8% 50px 8%;
+    background-color: #121419;
+    text-align: center;
+    border-bottom: 1px solid #1e222b;
+}
+
+.banner-content h1 {
+    font-size: 46px;
+    color: #ffffff;
+    margin: 10px 0;
+    font-weight: 700;
+}
+
+.banner-content p {
+    color: #64748b;
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Category Tabs Section */
+.menu-section {
+    padding: 60px 8%;
+    background-color: #0f1115;
+}
+
+.menu-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    background-color: #161920;
+    color: #94a3b8;
+    border: 1px solid #242936;
+    padding: 10px 24px;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.tab-btn:hover, .tab-btn.active {
+    background-color: #ff3366; /* Neon Crimson Accent */
+    color: #ffffff;
+    border-color: #ff3366;
+    box-shadow: 0px 4px 15px rgba(255, 51, 102, 0.25);
+}
+
+/* Menu Layout Grid */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 30px;
+}
+
+/* Individual Menu Card */
+.menu-item {
+    background-color: #161920;
+    border: 1px solid #242936;
+    border-radius: 6px;
+    display: flex;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    border-color: #ff3366;
+}
+
+/* Card Image Left Side Placeholder */
+.item-img-placeholder {
+    width: 150px;
+    background-color: #1e222b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #475569;
+    font-size: 11px;
+    text-align: center;
+    padding: 10px;
+    font-weight: 500;
+    border-right: 1px solid #242936;
+    flex-shrink: 0;
+}
+
+/* Card Text Content Right Side */
+.item-details {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 10px;
+    gap: 15px;
+}
+
+.item-header h3 {
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.item-price {
+    color: #ff3366;
+    font-weight: 600;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.item-details p {
+    color: #64748b;
+    font-size: 13.5px;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+/* Responsive view tweaks for smaller screens */
+@media (max-width: 600px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+    .menu-item {
+        flex-direction: column;
+    }
+    .item-img-placeholder {
+        width: 100%;
+        height: 120px;
+        border-right: none;
+        border-bottom: 1px solid #242936;
+    }
+    .item-details {
+        padding: 20px;
+    }
+}
+/* ==========================================================================
+   Reservation Page Styles
+   ========================================================================== */
+
+.reservation-section {
+    padding: 80px 8%;
+    background-color: #0f1115;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+}
+
+.reservation-container {
+    display: flex;
+    gap: 50px;
+    width: 100%;
+    align-items: flex-start;
+}
+
+/* Left Content Column */
+.reservation-info {
+    flex: 1;
+    max-width: 450px;
+}
+
+.reservation-info h2 {
+    font-size: 42px;
+    color: #ffffff;
+    margin: 10px 0 20px 0;
+    font-weight: 700;
+}
+
+.reservation-info p {
+    color: #64748b;
+    font-size: 14.5px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.info-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-item strong {
+    color: #ff3366; /* Crimson Accent */
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.info-item p {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* Right Form Box Column */
+.reservation-form-box {
+    flex: 1.5;
+    background-color: #161920;
+    border: 1px solid #242936;
+    padding: 40px;
+    border-radius: 6px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group.full-width {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    color: #cbd5e1;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Input Fields Design Styling */
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    background-color: #0f1115;
+    border: 1px solid #242936;
+    color: #ffffff;
+    padding: 12px 15px;
+    font-size: 14px;
+    border-radius: 4px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+/* Slick focus glow style */
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+    border-color: #ff3366;
+    box-shadow: 0 0 8px rgba(255, 51, 102, 0.15);
+}
+
+/* Styling dropdown options */
+.form-group select option {
+    background-color: #161920;
+    color: #ffffff;
+}
+
+.form-submit-btn {
+    width: 100%;
+    cursor: pointer;
+    padding: 15px !important;
+    font-size: 13px !important;
+}
+
+/* Responsive View Form Changes */
+@media (max-width: 900px) {
+    .reservation-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .reservation-info {
+        max-width: 100%;
+    }
+    .reservation-form-box {
+        width: 100%;
+        padding: 25px;
+    }
+}
+/* ==========================================================================
+   About Page Styles
+   ========================================================================== */
+
+.about-content-section {
+    padding: 90px 8%;
+    background-color: #0f1115;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    width: 100%;
+}
+
+/* Left Side Content */
+.about-text-block {
+    flex: 1.2;
+}
+
+.about-text-block h2 {
+    font-size: 40px;
+    color: #ffffff;
+    margin: 15px 0 25px 0;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.about-text-block p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+/* Stats Counter Grid Layout */
+.about-stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+    border-top: 1px solid #242936;
+    padding-top: 30px;
+}
+
+.stat-box h3 {
+    font-size: 32px;
+    color: #ff3366; /* Modern Crimson Accent */
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.stat-box p {
+    color: #cbd5e1;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0;
+}
+
+/* Right Side Image Box */
+.about-image-block {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.about-img-placeholder {
+    width: 100%;
+    height: 420px;
+    background-color: #161920;
+    border: 1px solid #242936;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #475569;
+    font-size: 13px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover Effect on About Image Container */
+.about-img-placeholder:hover {
+    border-color: #ff3366;
+    transition: border-color 0.3s ease;
+}
+
+/* Responsive Styles for Smaller Devices */
+@media (max-width: 900px) {
+    .about-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .about-text-block h2 {
+        font-size: 32px;
+    }
+    .about-img-placeholder {
+        height: 300px;
+    }
+    .about-stats {
+        justify-content: space-between;
+        gap: 15px;
+    }
+}
+/* ==========================================================================
+   Pindi Deals Page Styles
+   ========================================================================== */
+
+.deals-section {
+    padding: 70px 8%;
+    background-color: #0f1115;
+}
+
+/* 3-Column Layout Grid for Deals */
+.deals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+}
+
+/* Individual Deal Card Design */
+.deal-card {
+    background-color: #161920;
+    border: 1px solid #242936;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.deal-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff3366; /* Crimson Accent Glow */
+}
+
+/* Top Floating Badges */
+.deal-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #ff3366;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+    z-index: 5;
+}
+
+.deal-badge-exclusive {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #ffffff;
+    color: #0f1115;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+    z-index: 5;
+}
+
+/* Deal Card Top Image Placeholder */
+.deal-img-placeholder {
+    height: 200px;
+    background-color: #1e222b;
+    border-bottom: 1px solid #242936;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #475569;
+    font-size: 12px;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Deal Card Content Body */
+.deal-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.deal-body h3 {
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.deal-items {
+    color: #64748b;
+    font-size: 13.5px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+/* Price Section Styling */
+.deal-footer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.old-price {
+    color: #475569;
+    text-decoration: line-through;
+    font-size: 14px;
+}
+
+.new-price {
+    color: #ff3366;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Custom Deal Button Override */
+.deal-btn {
+    text-align: center;
+    width: 100%;
+}
+
+/* Mobile responsive view adjustments */
+@media (max-width: 480px) {
+    .deals-grid {
+        grid-template-columns: 1fr;
+    }
+    .deal-body {
+        padding: 20px;
+    }
+}
+/* ==========================================================================
+   Gallery Page Styles
+   ========================================================================== */
+
+.gallery-section {
+    padding: 60px 8% 90px 8%;
+    background-color: #0f1115;
+}
+
+/* 3-Column Premium Responsive Layout Grid for Images */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+/* Individual Gallery Item Container */
+.gallery-item {
+    position: relative;
+    height: 280px;
+    background-color: #161920;
+    border: 1px solid #242936;
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* Simulated Image Box Placeholder */
+.gallery-img-box {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #475569;
+    font-size: 13px;
+    text-align: center;
+    font-weight: 500;
+    padding: 20px;
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+/* Smooth Image Zoom Layer on Card Hover */
+.gallery-item:hover .gallery-img-box {
+    transform: scale(1.06);
+    color: #ff3366; /* Changes placeholder text color temporarily on hover */
+}
+
+/* Hidden Overlay Box (Slides or Fades Up) */
+.gallery-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(15, 17, 21, 0.95) 20%, rgba(15, 17, 21, 0.4) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    opacity: 0;
+    transition: opacity 0.3s ease, border-color 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+/* Show Overlay Details Smoothly on Hover */
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+    border-color: #ff3366; /* Crimson Base Line Highlight */
+}
+
+.gallery-overlay h4 {
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.gallery-overlay p {
+    color: #ff3366; /* Crimson Accent Subtext */
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+/* Mobile Devices Screen Adjustments */
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    .gallery-item {
+        height: 240px;
+    }
+}
+/* ==========================================================================
+   Catering Page Styles
+   ========================================================================== */
+
+.catering-section {
+    padding: 70px 8% 90px 8%;
+    background-color: #0f1115;
+}
+
+/* 3-Column Services Layout Grid */
+.catering-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+/* Individual Catering Card Design */
+.catering-card {
+    background-color: #161920;
+    border: 1px solid #242936;
+    padding: 40px 30px;
+    border-radius: 6px;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.catering-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff3366; /* Neon Crimson Glow */
+}
+
+/* Icon Presentation Box */
+.catering-icon {
+    font-size: 36px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.catering-card h3 {
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.catering-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    font-weight: 400;
+}
+
+/* Event Contact CTA Box Section */
+.catering-cta-box {
+    background-color: #161920;
+    border: 1px solid #242936;
+    border-radius: 6px;
+    padding: 50px;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.catering-cta-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background-color: #ff3366; /* Red highlight element line */
+}
+
+.catering-cta-box h2 {
+    font-size: 32px;
+    color: #ffffff;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.catering-cta-box p {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Mobile responsive fixes */
+@media (max-width: 600px) {
+    .catering-cta-box {
+        padding: 30px 20px;
+    }
+    .catering-cta-box h2 {
+        font-size: 24px;
+    }
+}
+/* ==========================================================================
+   Testimonials / Reviews Page Styles
+   ========================================================================== */
+
+.reviews-section {
+    padding: 70px 8% 90px 8%;
+    background-color: #0f1115;
+}
+
+/* 3-Column Reviews Card Grid Layout */
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* Individual Review Card Design */
+.review-card {
+    background-color: #161920;
+    border: 1px solid #242936;
+    padding: 35px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff3366; /* Neon Crimson Glow on Hover */
+}
+
+/* Rating Stars Color System */
+.rating-stars {
+    color: #ff3366; /* Custom Dynamic Crimson Accent Stars */
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.review-text {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.7;
+    font-style: italic;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+/* User Identity Details Row */
+.reviewer-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #242936;
+    padding-top: 20px;
+}
+
+/* Circular Letter Avatar Instead of Empty Images */
+.reviewer-avatar {
+    width: 45px;
+    height: 45px;
+    background-color: #1e222b;
+    border: 1px solid #334155;
+    color: #ff3366;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 50%;
+}
+
+.reviewer-info h4 {
+    font-size: 15px;
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.reviewer-info span {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+/* Mobile responsive fix */
+@media (max-width: 480px) {
+    .review-card {
+        padding: 25px;
+    }
+}
+/* ==========================================================================
+   Careers Page Styles
+   ========================================================================== */
+
+.careers-section {
+    padding: 70px 8% 90px 8%;
+    background-color: #0f1115;
+}
+
+.careers-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.careers-container h2 {
+    font-size: 32px;
+    color: #ffffff;
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.section-desc {
+    color: #64748b;
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 50px;
+}
+
+/* Vertical Jobs List Wrapper */
+.jobs-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Individual Job Row Item Styling */
+.job-row {
+    background-color: #161920;
+    border: 1px solid #242936;
+    border-radius: 6px;
+    padding: 25px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.job-row:hover {
+    border-color: #ff3366; /* Crimson Border Glow on Hover */
+    transform: translateX(5px); /* Smooth slight push effect */
+}
+
+/* Left Side Job Details Inside Row */
+.job-info h3 {
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.job-meta {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.job-meta span {
+    color: #ff3366; /* Red color for dot bullet separators */
+    margin: 0 8px;
+}
+
+/* Adjust button width for job row */
+.job-btn {
+    padding: 10px 22px;
+    font-size: 11px;
+}
+
+/* Responsive View Media Queries */
+@media (max-width: 650px) {
+    .job-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 25px;
+    }
+    .job-row:hover {
+        transform: translateY(-3px); /* Changes direction to vertical lift on mobile */
+    }
+    .job-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+/* ==========================================================================
+   Contact Hub Page Styles
+   ========================================================================== */
+
+.contact-section {
+    padding: 70px 8% 90px 8%;
+    background-color: #0f1115;
+}
+
+.contact-container {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 60px;
+    align-items: flex-start;
+}
+
+/* Left Contact Info Column */
+.contact-details-box {
+    flex: 1;
+    max-width: 400px;
+}
+
+.contact-details-box h2 {
+    font-size: 36px;
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.contact-details-box p {
+    color: #64748b;
+    font-size: 14.5px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.contact-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.c-info-item strong {
+    color: #ff3366; /* Neon Crimson Label */
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.c-info-item p {
+    color: #cbd5e1;
+    font-size: 14.5px;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+/* Right Message Form Column */
+.contact-form-box {
+    flex: 1.5;
+    background-color: #161920;
+    border: 1px solid #242936;
+    padding: 40px;
+    border-radius: 6px;
+}
+
+.c-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.c-form-group label {
+    color: #cbd5e1;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Input Styles */
+.c-form-group input,
+.c-form-group textarea {
+    background-color: #0f1115;
+    border: 1px solid #242936;
+    color: #ffffff;
+    padding: 12px 15px;
+    font-size: 14px;
+    border-radius: 4px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.c-form-group input:focus,
+.c-form-group textarea:focus {
+    border-color: #ff3366;
+    box-shadow: 0 0 8px rgba(255, 51, 102, 0.15);
+}
+
+.contact-submit-btn {
+    width: 100%;
+    cursor: pointer;
+    padding: 14px !important;
+    font-size: 12px !important;
+}
+
+/* Bottom Map Section Wrapper */
+.map-wrapper {
+    width: 100%;
+}
+
+.map-placeholder {
+    width: 100%;
+    height: 350px;
+    background-color: #161920;
+    border: 1px solid #242936;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.map-placeholder:hover {
+    border-color: #ff3366;
+    transition: border-color 0.3s ease;
+}
+
+/* Responsive view tweaks */
+@media (max-width: 850px) {
+    .contact-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .contact-details-box {
+        max-width: 100%;
+    }
+    .contact-form-box {
+        width: 100%;
+        padding: 25px;
+    }
+}
+/* ==========================================================================
+   Real Images Integration & Layout Fixes
+   ========================================================================== */
+
+/* Gallery Real Image Settings */
+.gallery-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    display: block;
+}
+
+/* Zoom effect on Gallery Item Hover */
+.gallery-item:hover .gallery-img {
+    transform: scale(1.08);
+}
+
+/* Deals Card Real Image Settings */
+.deal-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid #242936;
+}
+
+/* About Section Image Block and Image Styling */
+.about-main-section {
+    padding: 80px 8%;
+    background-color: #0f1115;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-text-block {
+    flex: 1;
+}
+
+.about-text-block h2 {
+    font-size: 36px;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.about-text-block p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.about-image-block {
+    flex: 1;
+}
+
+.about-img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #242936;
+    display: block;
+}
+
+/* Responsive adjustments for About Section */
+@media (max-width: 850px) {
+    .about-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .about-img {
+        height: 300px;
+    }
+}
+/* ==========================================================================
+   Main Menu Page Live Image Adjustments
+   ========================================================================== */
+
+.menu-section {
+    padding: 60px 8% 90px 8%;
+    background-color: #0f1115;
+}
+
+/* Horizontal alignment setup for menu cards */
+.menu-main-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(48%, 1fr));
+    gap: 30px;
+}
+
+/* Row-based inner card structure */
+.menu-item-card {
+    display: flex;
+    background-color: #161920;
+    border: 1px solid #242936;
+    border-radius: 6px;
+    overflow: hidden;
+    height: 180px;
+    transition: border-color 0.3s ease;
+}
+
+.menu-item-card:hover {
+    border-color: #ff3366;
+}
+
+/* Fixed left side container box for the image */
+.menu-item-img-box {
+    width: 35%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #0f1115;
+}
+
+.menu-live-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.menu-item-card:hover .menu-live-img {
+    transform: scale(1.06);
+}
+
+/* Right side content layout inside the row */
+.menu-item-details {
+    width: 65%;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.menu-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+    gap: 10px;
+}
+
+.menu-item-header h3 {
+    font-size: 18px;
+    color: #ffffff;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.menu-price {
+    color: #ff3366;
+    font-weight: 600;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.menu-item-details p {
+    color: #64748b;
+    font-size: 13.5px;
+    line-height: 1.5;
+}
+
+/* Responsive tweaks for smaller screens */
+@media (max-width: 900px) {
+    .menu-main-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .menu-item-card {
+        flex-direction: column;
+        height: auto;
+    }
+    .menu-item-img-box {
+        width: 100%;
+        height: 160px;
+    }
+    .menu-item-details {
+        width: 100%;
+        padding: 20px;
+    }
+}
+/* ==========================================================================
+   Home Page Live Images & Layout Fixes
+   ========================================================================== */
+
+/* Hero Background Image Settings with dark luxurious blending */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 5%;
+}
+
+/* Dark gradient overlay to keep text highly readable */
+.hero-bg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(15, 17, 21, 0.85), rgba(15, 17, 21, 0.95));
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+/* Showcase Grid Styling */
+.featured-section {
+    padding: 80px 8%;
+    background-color: #0f1115;
+}
+
+.section-title-box {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title-box span {
+    color: #ff3366;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.section-title-box h2 {
+    font-size: 36px;
+    color: #ffffff;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+}
+
+/* Individual Featured Card */
+.featured-card {
+    background-color: #161920;
+    border: 1px solid #242936;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.featured-card:hover {
+    transform: translateY(-5px);
+}
+
+.featured-img-box {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+}
+
+.featured-live-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.featured-card:hover .featured-live-img {
+    transform: scale(1.05);
+}
+
+.featured-card-body {
+    padding: 30px;
+}
+
+.featured-card-body h3 {
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.featured-card-body p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.card-link {
+    color: #ff3366;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.card-link:hover {
+    color: #ffffff;
+}
+
+/* Responsive fix for smaller mobile phones */
+@media (max-width: 480px) {
+    .featured-grid {
+        grid-template-columns: 1fr;
+    }
+    .featured-card-body {
+        padding: 20px;
+    }
+}
+/* ==========================================================================
+   Premium Navigation Dropdown Hover Fix
+   ========================================================================== */
+
+header nav ul li.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown Content Box */
+header nav .dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%; /* Yeh bilkul button ke neechay se start hoga */
+    left: 0;
+    background-color: #161920;
+    min-width: 180px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.5);
+    border: 1px solid #242936;
+    border-radius: 4px;
+    z-index: 100;
+    margin-top: 0; /* Kisi bhi qism ka gap khatam karne ke liye */
+    padding: 5px 0;
+}
+
+/* Invisible bridge padding taake mouse neechay aate waqt menu ghayab na ho */
+header nav .dropdown-content::before {
+    content: '';
+    position: absolute;
+    top: -15px; /* Dropdown ke upar 15px ka invisible area banaye ga */
+    left: 0;
+    right: 0;
+    height: 15px;
+}
+
+/* Dropdown Links */
+header nav .dropdown-content a {
+    color: #64748b;
+    padding: 12px 20px;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect on sub-menu links */
+header nav .dropdown-content a:hover {
+    background-color: #1f242e;
+    color: #ff3366;
+    padding-left: 25px; /* Chota sa premium sliding animation */
+}
+
+/* Smooth display on hover */
+header nav li.dropdown:hover .dropdown-content {
+    display: block;
+}
